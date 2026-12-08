@@ -1,4 +1,5 @@
-""" values file """
+"""values file"""
+
 DevelopmentStatus__1_Planning = "Development Status :: 1 - Planning"
 DevelopmentStatus__2_Pre_Alpha = "Development Status :: 2 - Pre-Alpha"
 DevelopmentStatus__3_Alpha = "Development Status :: 3 - Alpha"
@@ -57,7 +58,7 @@ Environment__GPU__NVIDIACUDA__12__124 = "Environment :: GPU :: NVIDIA CUDA :: 12
 Environment__GPU__NVIDIACUDA__12__125 = "Environment :: GPU :: NVIDIA CUDA :: 12 :: 12.5"
 Environment__GPU__NVIDIACUDA__12__126 = "Environment :: GPU :: NVIDIA CUDA :: 12 :: 12.6"
 Environment__GPU__NVIDIACUDA__13 = "Environment :: GPU :: NVIDIA CUDA :: 13"
-Environment__Handhelds_PDAs = "Environment :: Handhelds/PDA\'s"
+Environment__Handhelds_PDAs = "Environment :: Handhelds/PDA's"
 Environment__MacOSX = "Environment :: MacOS X"
 Environment__MacOSX__Aqua = "Environment :: MacOS X :: Aqua"
 Environment__MacOSX__Carbon = "Environment :: MacOS X :: Carbon"
@@ -155,8 +156,7 @@ Framework__Jupyter__JupyterLab__2 = "Framework :: Jupyter :: JupyterLab :: 2"
 Framework__Jupyter__JupyterLab__3 = "Framework :: Jupyter :: JupyterLab :: 3"
 Framework__Jupyter__JupyterLab__4 = "Framework :: Jupyter :: JupyterLab :: 4"
 Framework__Jupyter__JupyterLab__Extensions = "Framework :: Jupyter :: JupyterLab :: Extensions"
-Framework__Jupyter__JupyterLab__Extensions__MimeRenderers = \
-    "Framework :: Jupyter :: JupyterLab :: Extensions :: Mime Renderers"
+Framework__Jupyter__JupyterLab__Extensions__MimeRenderers = "Framework :: Jupyter :: JupyterLab :: Extensions :: Mime Renderers"
 Framework__Jupyter__JupyterLab__Extensions__Prebuilt = "Framework :: Jupyter :: JupyterLab :: Extensions :: Prebuilt"
 Framework__Jupyter__JupyterLab__Extensions__Themes = "Framework :: Jupyter :: JupyterLab :: Extensions :: Themes"
 Framework__Kedro = "Framework :: Kedro"
@@ -267,12 +267,9 @@ IntendedAudience__Science_Research = "Intended Audience :: Science/Research"
 IntendedAudience__SystemAdministrators = "Intended Audience :: System Administrators"
 IntendedAudience__TelecommunicationsIndustry = "Intended Audience :: Telecommunications Industry"
 License__AladdinFreePublicLicense_AFPL_ = "License :: Aladdin Free Public License (AFPL)"
-License__CC010Universal_CC010_PublicDomainDedication = \
-    "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
-License__CeCILL_BFreeSoftwareLicenseAgreement_CECILL_B_ = \
-    "License :: CeCILL-B Free Software License Agreement (CECILL-B)"
-License__CeCILL_CFreeSoftwareLicenseAgreement_CECILL_C_ = \
-    "License :: CeCILL-C Free Software License Agreement (CECILL-C)"
+License__CC010Universal_CC010_PublicDomainDedication = "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+License__CeCILL_BFreeSoftwareLicenseAgreement_CECILL_B_ = "License :: CeCILL-B Free Software License Agreement (CECILL-B)"
+License__CeCILL_CFreeSoftwareLicenseAgreement_CECILL_C_ = "License :: CeCILL-C Free Software License Agreement (CECILL-C)"
 License__DFSGapproved = "License :: DFSG approved"
 License__EiffelForumLicense_EFL_ = "License :: Eiffel Forum License (EFL)"
 License__FreeForEducationalUse = "License :: Free For Educational Use"
@@ -292,56 +289,63 @@ License__OSIApproved__ApplePublicSourceLicense = "License :: OSI Approved :: App
 License__OSIApproved__ArtisticLicense = "License :: OSI Approved :: Artistic License"
 License__OSIApproved__AttributionAssuranceLicense = "License :: OSI Approved :: Attribution Assurance License"
 License__OSIApproved__BSDLicense = "License :: OSI Approved :: BSD License"
-License__OSIApproved__BlueOakModelLicense_BlueOak_100_ = \
-    "License :: OSI Approved :: Blue Oak Model License (BlueOak-1.0.0)"
-License__OSIApproved__BoostSoftwareLicense10_BSL_10_ = \
-    "License :: OSI Approved :: Boost Software License 1.0 (BSL-1.0)"
-License__OSIApproved__CEACNRSInriaLogicielLibreLicenseversion21_CeCILL_21_ = \
+License__OSIApproved__BlueOakModelLicense_BlueOak_100_ = "License :: OSI Approved :: Blue Oak Model License (BlueOak-1.0.0)"
+License__OSIApproved__BoostSoftwareLicense10_BSL_10_ = "License :: OSI Approved :: Boost Software License 1.0 (BSL-1.0)"
+License__OSIApproved__CEACNRSInriaLogicielLibreLicenseversion21_CeCILL_21_ = (
     "License :: OSI Approved :: CEA CNRS Inria Logiciel Libre License, version 2.1 (CeCILL-2.1)"
+)
 License__OSIApproved__CMULicense_MIT_CMU_ = "License :: OSI Approved :: CMU License (MIT-CMU)"
-License__OSIApproved__CommonDevelopmentandDistributionLicense10_CDDL_10_ = \
+License__OSIApproved__CommonDevelopmentandDistributionLicense10_CDDL_10_ = (
     "License :: OSI Approved :: Common Development and Distribution License 1.0 (CDDL-1.0)"
+)
 License__OSIApproved__CommonPublicLicense = "License :: OSI Approved :: Common Public License"
-License__OSIApproved__EclipsePublicLicense10_EPL_10_ = \
-    "License :: OSI Approved :: Eclipse Public License 1.0 (EPL-1.0)"
-License__OSIApproved__EclipsePublicLicense20_EPL_20_ = \
-    "License :: OSI Approved :: Eclipse Public License 2.0 (EPL-2.0)"
-License__OSIApproved__EducationalCommunityLicenseVersion20_ECL_20_ = \
+License__OSIApproved__EclipsePublicLicense10_EPL_10_ = "License :: OSI Approved :: Eclipse Public License 1.0 (EPL-1.0)"
+License__OSIApproved__EclipsePublicLicense20_EPL_20_ = "License :: OSI Approved :: Eclipse Public License 2.0 (EPL-2.0)"
+License__OSIApproved__EducationalCommunityLicenseVersion20_ECL_20_ = (
     "License :: OSI Approved :: Educational Community License, Version 2.0 (ECL-2.0)"
+)
 License__OSIApproved__EiffelForumLicense = "License :: OSI Approved :: Eiffel Forum License"
-License__OSIApproved__EuropeanUnionPublicLicence10_EUPL10_ = \
+License__OSIApproved__EuropeanUnionPublicLicence10_EUPL10_ = (
     "License :: OSI Approved :: European Union Public Licence 1.0 (EUPL 1.0)"
-License__OSIApproved__EuropeanUnionPublicLicence11_EUPL11_ = \
+)
+License__OSIApproved__EuropeanUnionPublicLicence11_EUPL11_ = (
     "License :: OSI Approved :: European Union Public Licence 1.1 (EUPL 1.1)"
-License__OSIApproved__EuropeanUnionPublicLicence12_EUPL12_ = \
+)
+License__OSIApproved__EuropeanUnionPublicLicence12_EUPL12_ = (
     "License :: OSI Approved :: European Union Public Licence 1.2 (EUPL 1.2)"
-License__OSIApproved__GNUAfferoGeneralPublicLicensev3 = \
-    "License :: OSI Approved :: GNU Affero General Public License v3"
-License__OSIApproved__GNUAfferoGeneralPublicLicensev3orlater_AGPLv3__ = \
+)
+License__OSIApproved__GNUAfferoGeneralPublicLicensev3 = "License :: OSI Approved :: GNU Affero General Public License v3"
+License__OSIApproved__GNUAfferoGeneralPublicLicensev3orlater_AGPLv3__ = (
     "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)"
-License__OSIApproved__GNUFreeDocumentationLicense_FDL_ = \
-    "License :: OSI Approved :: GNU Free Documentation License (FDL)"
+)
+License__OSIApproved__GNUFreeDocumentationLicense_FDL_ = "License :: OSI Approved :: GNU Free Documentation License (FDL)"
 License__OSIApproved__GNUGeneralPublicLicense_GPL_ = "License :: OSI Approved :: GNU General Public License (GPL)"
-License__OSIApproved__GNUGeneralPublicLicensev2_GPLv2_ = \
-    "License :: OSI Approved :: GNU General Public License v2 (GPLv2)"
-License__OSIApproved__GNUGeneralPublicLicensev2orlater_GPLv2__ = \
+License__OSIApproved__GNUGeneralPublicLicensev2_GPLv2_ = "License :: OSI Approved :: GNU General Public License v2 (GPLv2)"
+License__OSIApproved__GNUGeneralPublicLicensev2orlater_GPLv2__ = (
     "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)"
-License__OSIApproved__GNUGeneralPublicLicensev3_GPLv3_ = \
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)"
-License__OSIApproved__GNUGeneralPublicLicensev3orlater_GPLv3__ = \
+)
+License__OSIApproved__GNUGeneralPublicLicensev3_GPLv3_ = "License :: OSI Approved :: GNU General Public License v3 (GPLv3)"
+License__OSIApproved__GNUGeneralPublicLicensev3orlater_GPLv3__ = (
     "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)"
-License__OSIApproved__GNULesserGeneralPublicLicensev2_LGPLv2_ = \
+)
+License__OSIApproved__GNULesserGeneralPublicLicensev2_LGPLv2_ = (
     "License :: OSI Approved :: GNU Lesser General Public License v2 (LGPLv2)"
-License__OSIApproved__GNULesserGeneralPublicLicensev2orlater_LGPLv2__ = \
+)
+License__OSIApproved__GNULesserGeneralPublicLicensev2orlater_LGPLv2__ = (
     "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)"
-License__OSIApproved__GNULesserGeneralPublicLicensev3_LGPLv3_ = \
+)
+License__OSIApproved__GNULesserGeneralPublicLicensev3_LGPLv3_ = (
     "License :: OSI Approved :: GNU Lesser General Public License v3 (LGPLv3)"
-License__OSIApproved__GNULesserGeneralPublicLicensev3orlater_LGPLv3__ = \
+)
+License__OSIApproved__GNULesserGeneralPublicLicensev3orlater_LGPLv3__ = (
     "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"
-License__OSIApproved__GNULibraryorLesserGeneralPublicLicense_LGPL_ = \
+)
+License__OSIApproved__GNULibraryorLesserGeneralPublicLicense_LGPL_ = (
     "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
-License__OSIApproved__HistoricalPermissionNoticeandDisclaimer_HPND_ = \
+)
+License__OSIApproved__HistoricalPermissionNoticeandDisclaimer_HPND_ = (
     "License :: OSI Approved :: Historical Permission Notice and Disclaimer (HPND)"
+)
 License__OSIApproved__IBMPublicLicense = "License :: OSI Approved :: IBM Public License"
 License__OSIApproved__ISCLicense_ISCL_ = "License :: OSI Approved :: ISC License (ISCL)"
 License__OSIApproved__MITLicense = "License :: OSI Approved :: MIT License"
@@ -349,33 +353,31 @@ License__OSIApproved__MITNoAttributionLicense_MIT_0_ = "License :: OSI Approved 
 License__OSIApproved__MirOSLicense_MirOS_ = "License :: OSI Approved :: MirOS License (MirOS)"
 License__OSIApproved__MotosotoLicense = "License :: OSI Approved :: Motosoto License"
 License__OSIApproved__MozillaPublicLicense10_MPL_ = "License :: OSI Approved :: Mozilla Public License 1.0 (MPL)"
-License__OSIApproved__MozillaPublicLicense11_MPL11_ = \
-    "License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)"
-License__OSIApproved__MozillaPublicLicense20_MPL20_ = \
-    "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
-License__OSIApproved__MulanPermissiveSoftwareLicensev2_MulanPSL_20_ = \
+License__OSIApproved__MozillaPublicLicense11_MPL11_ = "License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)"
+License__OSIApproved__MozillaPublicLicense20_MPL20_ = "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+License__OSIApproved__MulanPermissiveSoftwareLicensev2_MulanPSL_20_ = (
     "License :: OSI Approved :: Mulan Permissive Software License v2 (MulanPSL-2.0)"
-License__OSIApproved__NASAOpenSourceAgreementv13_NASA_13_ = \
+)
+License__OSIApproved__NASAOpenSourceAgreementv13_NASA_13_ = (
     "License :: OSI Approved :: NASA Open Source Agreement v1.3 (NASA-1.3)"
+)
 License__OSIApproved__NethackGeneralPublicLicense = "License :: OSI Approved :: Nethack General Public License"
 License__OSIApproved__NokiaOpenSourceLicense = "License :: OSI Approved :: Nokia Open Source License"
 License__OSIApproved__OpenGroupTestSuiteLicense = "License :: OSI Approved :: Open Group Test Suite License"
 License__OSIApproved__OpenSoftwareLicense30_OSL_30_ = "License :: OSI Approved :: Open Software License 3.0 (OSL-3.0)"
 License__OSIApproved__PostgreSQLLicense = "License :: OSI Approved :: PostgreSQL License"
-License__OSIApproved__PythonLicense_CNRIPythonLicense_ = \
-    "License :: OSI Approved :: Python License (CNRI Python License)"
-License__OSIApproved__PythonSoftwareFoundationLicense = \
-    "License :: OSI Approved :: Python Software Foundation License"
+License__OSIApproved__PythonLicense_CNRIPythonLicense_ = "License :: OSI Approved :: Python License (CNRI Python License)"
+License__OSIApproved__PythonSoftwareFoundationLicense = "License :: OSI Approved :: Python Software Foundation License"
 License__OSIApproved__QtPublicLicense_QPL_ = "License :: OSI Approved :: Qt Public License (QPL)"
 License__OSIApproved__RicohSourceCodePublicLicense = "License :: OSI Approved :: Ricoh Source Code Public License"
 License__OSIApproved__SILOpenFontLicense11_OFL_11_ = "License :: OSI Approved :: SIL Open Font License 1.1 (OFL-1.1)"
 License__OSIApproved__SleepycatLicense = "License :: OSI Approved :: Sleepycat License"
 License__OSIApproved__SunPublicLicense = "License :: OSI Approved :: Sun Public License"
 License__OSIApproved__TheUnlicense_Unlicense_ = "License :: OSI Approved :: The Unlicense (Unlicense)"
-License__OSIApproved__UniversalPermissiveLicense_UPL_ = \
-    "License :: OSI Approved :: Universal Permissive License (UPL)"
-License__OSIApproved__UniversityofIllinois_NCSAOpenSourceLicense = \
+License__OSIApproved__UniversalPermissiveLicense_UPL_ = "License :: OSI Approved :: Universal Permissive License (UPL)"
+License__OSIApproved__UniversityofIllinois_NCSAOpenSourceLicense = (
     "License :: OSI Approved :: University of Illinois/NCSA Open Source License"
+)
 License__OSIApproved__VovidaSoftwareLicense10 = "License :: OSI Approved :: Vovida Software License 1.0"
 License__OSIApproved__W3CLicense = "License :: OSI Approved :: W3C License"
 License__OSIApproved__Zero_ClauseBSD_0BSD_ = "License :: OSI Approved :: Zero-Clause BSD (0BSD)"
@@ -456,21 +458,17 @@ OperatingSystem__MacOS__MacOSX = "Operating System :: MacOS :: MacOS X"
 OperatingSystem__Microsoft = "Operating System :: Microsoft"
 OperatingSystem__Microsoft__MS_DOS = "Operating System :: Microsoft :: MS-DOS"
 OperatingSystem__Microsoft__Windows = "Operating System :: Microsoft :: Windows"
-OperatingSystem__Microsoft__Windows__Windows31orEarlier = \
-    "Operating System :: Microsoft :: Windows :: Windows 3.1 or Earlier"
+OperatingSystem__Microsoft__Windows__Windows31orEarlier = "Operating System :: Microsoft :: Windows :: Windows 3.1 or Earlier"
 OperatingSystem__Microsoft__Windows__Windows7 = "Operating System :: Microsoft :: Windows :: Windows 7"
 OperatingSystem__Microsoft__Windows__Windows8 = "Operating System :: Microsoft :: Windows :: Windows 8"
 OperatingSystem__Microsoft__Windows__Windows81 = "Operating System :: Microsoft :: Windows :: Windows 8.1"
 OperatingSystem__Microsoft__Windows__Windows10 = "Operating System :: Microsoft :: Windows :: Windows 10"
 OperatingSystem__Microsoft__Windows__Windows11 = "Operating System :: Microsoft :: Windows :: Windows 11"
-OperatingSystem__Microsoft__Windows__Windows95_98_2000 = \
-    "Operating System :: Microsoft :: Windows :: Windows 95/98/2000"
+OperatingSystem__Microsoft__Windows__Windows95_98_2000 = "Operating System :: Microsoft :: Windows :: Windows 95/98/2000"
 OperatingSystem__Microsoft__Windows__WindowsCE = "Operating System :: Microsoft :: Windows :: Windows CE"
 OperatingSystem__Microsoft__Windows__WindowsNT_2000 = "Operating System :: Microsoft :: Windows :: Windows NT/2000"
-OperatingSystem__Microsoft__Windows__WindowsServer2003 = \
-    "Operating System :: Microsoft :: Windows :: Windows Server 2003"
-OperatingSystem__Microsoft__Windows__WindowsServer2008 = \
-    "Operating System :: Microsoft :: Windows :: Windows Server 2008"
+OperatingSystem__Microsoft__Windows__WindowsServer2003 = "Operating System :: Microsoft :: Windows :: Windows Server 2003"
+OperatingSystem__Microsoft__Windows__WindowsServer2008 = "Operating System :: Microsoft :: Windows :: Windows Server 2008"
 OperatingSystem__Microsoft__Windows__WindowsVista = "Operating System :: Microsoft :: Windows :: Windows Vista"
 OperatingSystem__Microsoft__Windows__WindowsXP = "Operating System :: Microsoft :: Windows :: Windows XP"
 OperatingSystem__OSIndependent = "Operating System :: OS Independent"
@@ -568,24 +566,18 @@ ProgrammingLanguage__Python__313 = "Programming Language :: Python :: 3.13"
 ProgrammingLanguage__Python__314 = "Programming Language :: Python :: 3.14"
 ProgrammingLanguage__Python__315 = "Programming Language :: Python :: 3.15"
 ProgrammingLanguage__Python__FreeThreading = "Programming Language :: Python :: Free Threading"
-ProgrammingLanguage__Python__FreeThreading__1_Unstable = \
-    "Programming Language :: Python :: Free Threading :: 1 - Unstable"
+ProgrammingLanguage__Python__FreeThreading__1_Unstable = "Programming Language :: Python :: Free Threading :: 1 - Unstable"
 ProgrammingLanguage__Python__FreeThreading__2_Beta = "Programming Language :: Python :: Free Threading :: 2 - Beta"
-ProgrammingLanguage__Python__FreeThreading__3_Stable = \
-    "Programming Language :: Python :: Free Threading :: 3 - Stable"
-ProgrammingLanguage__Python__FreeThreading__4_Resilient = \
-    "Programming Language :: Python :: Free Threading :: 4 - Resilient"
+ProgrammingLanguage__Python__FreeThreading__3_Stable = "Programming Language :: Python :: Free Threading :: 3 - Stable"
+ProgrammingLanguage__Python__FreeThreading__4_Resilient = "Programming Language :: Python :: Free Threading :: 4 - Resilient"
 ProgrammingLanguage__Python__Implementation = "Programming Language :: Python :: Implementation"
 ProgrammingLanguage__Python__Implementation__CPython = "Programming Language :: Python :: Implementation :: CPython"
 ProgrammingLanguage__Python__Implementation__GraalPy = "Programming Language :: Python :: Implementation :: GraalPy"
-ProgrammingLanguage__Python__Implementation__IronPython = \
-    "Programming Language :: Python :: Implementation :: IronPython"
+ProgrammingLanguage__Python__Implementation__IronPython = "Programming Language :: Python :: Implementation :: IronPython"
 ProgrammingLanguage__Python__Implementation__Jython = "Programming Language :: Python :: Implementation :: Jython"
-ProgrammingLanguage__Python__Implementation__MicroPython = \
-    "Programming Language :: Python :: Implementation :: MicroPython"
+ProgrammingLanguage__Python__Implementation__MicroPython = "Programming Language :: Python :: Implementation :: MicroPython"
 ProgrammingLanguage__Python__Implementation__PyPy = "Programming Language :: Python :: Implementation :: PyPy"
-ProgrammingLanguage__Python__Implementation__Stackless = \
-    "Programming Language :: Python :: Implementation :: Stackless"
+ProgrammingLanguage__Python__Implementation__Stackless = "Programming Language :: Python :: Implementation :: Stackless"
 ProgrammingLanguage__R = "Programming Language :: R"
 ProgrammingLanguage__REBOL = "Programming Language :: REBOL"
 ProgrammingLanguage__Rexx = "Programming Language :: Rexx"
@@ -636,65 +628,72 @@ Topic__DesktopEnvironment__FileManagers = "Topic :: Desktop Environment :: File 
 Topic__DesktopEnvironment__GNUstep = "Topic :: Desktop Environment :: GNUstep"
 Topic__DesktopEnvironment__Gnome = "Topic :: Desktop Environment :: Gnome"
 Topic__DesktopEnvironment__KDesktopEnvironment_KDE_ = "Topic :: Desktop Environment :: K Desktop Environment (KDE)"
-Topic__DesktopEnvironment__KDesktopEnvironment_KDE___Themes = \
+Topic__DesktopEnvironment__KDesktopEnvironment_KDE___Themes = (
     "Topic :: Desktop Environment :: K Desktop Environment (KDE) :: Themes"
+)
 Topic__DesktopEnvironment__PicoGUI = "Topic :: Desktop Environment :: PicoGUI"
 Topic__DesktopEnvironment__PicoGUI__Applications = "Topic :: Desktop Environment :: PicoGUI :: Applications"
 Topic__DesktopEnvironment__PicoGUI__Themes = "Topic :: Desktop Environment :: PicoGUI :: Themes"
 Topic__DesktopEnvironment__ScreenSavers = "Topic :: Desktop Environment :: Screen Savers"
 Topic__DesktopEnvironment__WindowManagers = "Topic :: Desktop Environment :: Window Managers"
 Topic__DesktopEnvironment__WindowManagers__Afterstep = "Topic :: Desktop Environment :: Window Managers :: Afterstep"
-Topic__DesktopEnvironment__WindowManagers__Afterstep__Themes = \
+Topic__DesktopEnvironment__WindowManagers__Afterstep__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: Afterstep :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__Applets = "Topic :: Desktop Environment :: Window Managers :: Applets"
 Topic__DesktopEnvironment__WindowManagers__Blackbox = "Topic :: Desktop Environment :: Window Managers :: Blackbox"
-Topic__DesktopEnvironment__WindowManagers__Blackbox__Themes = \
+Topic__DesktopEnvironment__WindowManagers__Blackbox__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: Blackbox :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__CTWM = "Topic :: Desktop Environment :: Window Managers :: CTWM"
-Topic__DesktopEnvironment__WindowManagers__CTWM__Themes = \
-    "Topic :: Desktop Environment :: Window Managers :: CTWM :: Themes"
-Topic__DesktopEnvironment__WindowManagers__Enlightenment = \
-    "Topic :: Desktop Environment :: Window Managers :: Enlightenment"
-Topic__DesktopEnvironment__WindowManagers__Enlightenment__Epplets = \
+Topic__DesktopEnvironment__WindowManagers__CTWM__Themes = "Topic :: Desktop Environment :: Window Managers :: CTWM :: Themes"
+Topic__DesktopEnvironment__WindowManagers__Enlightenment = "Topic :: Desktop Environment :: Window Managers :: Enlightenment"
+Topic__DesktopEnvironment__WindowManagers__Enlightenment__Epplets = (
     "Topic :: Desktop Environment :: Window Managers :: Enlightenment :: Epplets"
-Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR15 = \
+)
+Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR15 = (
     "Topic :: Desktop Environment :: Window Managers :: Enlightenment :: Themes DR15"
-Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR16 = \
+)
+Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR16 = (
     "Topic :: Desktop Environment :: Window Managers :: Enlightenment :: Themes DR16"
-Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR17 = \
+)
+Topic__DesktopEnvironment__WindowManagers__Enlightenment__ThemesDR17 = (
     "Topic :: Desktop Environment :: Window Managers :: Enlightenment :: Themes DR17"
+)
 Topic__DesktopEnvironment__WindowManagers__FVWM = "Topic :: Desktop Environment :: Window Managers :: FVWM"
-Topic__DesktopEnvironment__WindowManagers__FVWM__Themes = \
-    "Topic :: Desktop Environment :: Window Managers :: FVWM :: Themes"
+Topic__DesktopEnvironment__WindowManagers__FVWM__Themes = "Topic :: Desktop Environment :: Window Managers :: FVWM :: Themes"
 Topic__DesktopEnvironment__WindowManagers__Fluxbox = "Topic :: Desktop Environment :: Window Managers :: Fluxbox"
-Topic__DesktopEnvironment__WindowManagers__Fluxbox__Themes = \
+Topic__DesktopEnvironment__WindowManagers__Fluxbox__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: Fluxbox :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__IceWM = "Topic :: Desktop Environment :: Window Managers :: IceWM"
-Topic__DesktopEnvironment__WindowManagers__IceWM__Themes = \
-    "Topic :: Desktop Environment :: Window Managers :: IceWM :: Themes"
+Topic__DesktopEnvironment__WindowManagers__IceWM__Themes = "Topic :: Desktop Environment :: Window Managers :: IceWM :: Themes"
 Topic__DesktopEnvironment__WindowManagers__MetaCity = "Topic :: Desktop Environment :: Window Managers :: MetaCity"
-Topic__DesktopEnvironment__WindowManagers__MetaCity__Themes = \
+Topic__DesktopEnvironment__WindowManagers__MetaCity__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: MetaCity :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__Oroborus = "Topic :: Desktop Environment :: Window Managers :: Oroborus"
-Topic__DesktopEnvironment__WindowManagers__Oroborus__Themes = \
+Topic__DesktopEnvironment__WindowManagers__Oroborus__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: Oroborus :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__Sawfish = "Topic :: Desktop Environment :: Window Managers :: Sawfish"
-Topic__DesktopEnvironment__WindowManagers__Sawfish__Themes030 = \
+Topic__DesktopEnvironment__WindowManagers__Sawfish__Themes030 = (
     "Topic :: Desktop Environment :: Window Managers :: Sawfish :: Themes 0.30"
-Topic__DesktopEnvironment__WindowManagers__Sawfish__Themespre_030 = \
+)
+Topic__DesktopEnvironment__WindowManagers__Sawfish__Themespre_030 = (
     "Topic :: Desktop Environment :: Window Managers :: Sawfish :: Themes pre-0.30"
+)
 Topic__DesktopEnvironment__WindowManagers__Waimea = "Topic :: Desktop Environment :: Window Managers :: Waimea"
-Topic__DesktopEnvironment__WindowManagers__Waimea__Themes = \
-    "Topic :: Desktop Environment :: Window Managers :: Waimea :: Themes"
-Topic__DesktopEnvironment__WindowManagers__WindowMaker = \
-    "Topic :: Desktop Environment :: Window Managers :: Window Maker"
-Topic__DesktopEnvironment__WindowManagers__WindowMaker__Applets = \
+Topic__DesktopEnvironment__WindowManagers__Waimea__Themes = "Topic :: Desktop Environment :: Window Managers :: Waimea :: Themes"
+Topic__DesktopEnvironment__WindowManagers__WindowMaker = "Topic :: Desktop Environment :: Window Managers :: Window Maker"
+Topic__DesktopEnvironment__WindowManagers__WindowMaker__Applets = (
     "Topic :: Desktop Environment :: Window Managers :: Window Maker :: Applets"
-Topic__DesktopEnvironment__WindowManagers__WindowMaker__Themes = \
+)
+Topic__DesktopEnvironment__WindowManagers__WindowMaker__Themes = (
     "Topic :: Desktop Environment :: Window Managers :: Window Maker :: Themes"
+)
 Topic__DesktopEnvironment__WindowManagers__XFCE = "Topic :: Desktop Environment :: Window Managers :: XFCE"
-Topic__DesktopEnvironment__WindowManagers__XFCE__Themes = \
-    "Topic :: Desktop Environment :: Window Managers :: XFCE :: Themes"
+Topic__DesktopEnvironment__WindowManagers__XFCE__Themes = "Topic :: Desktop Environment :: Window Managers :: XFCE :: Themes"
 Topic__Documentation = "Topic :: Documentation"
 Topic__Documentation__Sphinx = "Topic :: Documentation :: Sphinx"
 Topic__Education = "Topic :: Education"
@@ -726,23 +725,21 @@ Topic__Internet__WAP = "Topic :: Internet :: WAP"
 Topic__Internet__WWW_HTTP = "Topic :: Internet :: WWW/HTTP"
 Topic__Internet__WWW_HTTP__Browsers = "Topic :: Internet :: WWW/HTTP :: Browsers"
 Topic__Internet__WWW_HTTP__DynamicContent = "Topic :: Internet :: WWW/HTTP :: Dynamic Content"
-Topic__Internet__WWW_HTTP__DynamicContent__CGITools_Libraries = \
+Topic__Internet__WWW_HTTP__DynamicContent__CGITools_Libraries = (
     "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: CGI Tools/Libraries"
-Topic__Internet__WWW_HTTP__DynamicContent__ContentManagementSystem = \
+)
+Topic__Internet__WWW_HTTP__DynamicContent__ContentManagementSystem = (
     "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Content Management System"
-Topic__Internet__WWW_HTTP__DynamicContent__MessageBoards = \
-    "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Message Boards"
-Topic__Internet__WWW_HTTP__DynamicContent__News_Diary = \
-    "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: News/Diary"
-Topic__Internet__WWW_HTTP__DynamicContent__PageCounters = \
-    "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Page Counters"
+)
+Topic__Internet__WWW_HTTP__DynamicContent__MessageBoards = "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Message Boards"
+Topic__Internet__WWW_HTTP__DynamicContent__News_Diary = "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: News/Diary"
+Topic__Internet__WWW_HTTP__DynamicContent__PageCounters = "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Page Counters"
 Topic__Internet__WWW_HTTP__DynamicContent__Wiki = "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Wiki"
 Topic__Internet__WWW_HTTP__HTTPServers = "Topic :: Internet :: WWW/HTTP :: HTTP Servers"
 Topic__Internet__WWW_HTTP__Indexing_Search = "Topic :: Internet :: WWW/HTTP :: Indexing/Search"
 Topic__Internet__WWW_HTTP__Session = "Topic :: Internet :: WWW/HTTP :: Session"
 Topic__Internet__WWW_HTTP__SiteManagement = "Topic :: Internet :: WWW/HTTP :: Site Management"
-Topic__Internet__WWW_HTTP__SiteManagement__LinkChecking = \
-    "Topic :: Internet :: WWW/HTTP :: Site Management :: Link Checking"
+Topic__Internet__WWW_HTTP__SiteManagement__LinkChecking = "Topic :: Internet :: WWW/HTTP :: Site Management :: Link Checking"
 Topic__Internet__WWW_HTTP__WSGI = "Topic :: Internet :: WWW/HTTP :: WSGI"
 Topic__Internet__WWW_HTTP__WSGI__Application = "Topic :: Internet :: WWW/HTTP :: WSGI :: Application"
 Topic__Internet__WWW_HTTP__WSGI__Middleware = "Topic :: Internet :: WWW/HTTP :: WSGI :: Middleware"
@@ -803,16 +800,18 @@ Topic__Scientific_Engineering__Astronomy = "Topic :: Scientific/Engineering :: A
 Topic__Scientific_Engineering__AtmosphericScience = "Topic :: Scientific/Engineering :: Atmospheric Science"
 Topic__Scientific_Engineering__Bio_Informatics = "Topic :: Scientific/Engineering :: Bio-Informatics"
 Topic__Scientific_Engineering__Chemistry = "Topic :: Scientific/Engineering :: Chemistry"
-Topic__Scientific_Engineering__ElectronicDesignAutomation_EDA_ = \
+Topic__Scientific_Engineering__ElectronicDesignAutomation_EDA_ = (
     "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)"
+)
 Topic__Scientific_Engineering__GIS = "Topic :: Scientific/Engineering :: GIS"
 Topic__Scientific_Engineering__HumanMachineInterfaces = "Topic :: Scientific/Engineering :: Human Machine Interfaces"
 Topic__Scientific_Engineering__Hydrology = "Topic :: Scientific/Engineering :: Hydrology"
 Topic__Scientific_Engineering__ImageProcessing = "Topic :: Scientific/Engineering :: Image Processing"
 Topic__Scientific_Engineering__ImageRecognition = "Topic :: Scientific/Engineering :: Image Recognition"
 Topic__Scientific_Engineering__InformationAnalysis = "Topic :: Scientific/Engineering :: Information Analysis"
-Topic__Scientific_Engineering__InterfaceEngine_ProtocolTranslator = \
+Topic__Scientific_Engineering__InterfaceEngine_ProtocolTranslator = (
     "Topic :: Scientific/Engineering :: Interface Engine/Protocol Translator"
+)
 Topic__Scientific_Engineering__Mathematics = "Topic :: Scientific/Engineering :: Mathematics"
 Topic__Scientific_Engineering__MedicalScienceApps = "Topic :: Scientific/Engineering :: Medical Science Apps."
 Topic__Scientific_Engineering__Oceanography = "Topic :: Scientific/Engineering :: Oceanography"
@@ -834,17 +833,21 @@ Topic__SoftwareDevelopment__Debuggers = "Topic :: Software Development :: Debugg
 Topic__SoftwareDevelopment__Disassemblers = "Topic :: Software Development :: Disassemblers"
 Topic__SoftwareDevelopment__Documentation = "Topic :: Software Development :: Documentation"
 Topic__SoftwareDevelopment__EmbeddedSystems = "Topic :: Software Development :: Embedded Systems"
-Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN_ = \
+Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN_ = (
     "Topic :: Software Development :: Embedded Systems :: Controller Area Network (CAN)"
-Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN___CANopen = \
+)
+Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN___CANopen = (
     "Topic :: Software Development :: Embedded Systems :: Controller Area Network (CAN) :: CANopen"
-Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN___J1939 = \
+)
+Topic__SoftwareDevelopment__EmbeddedSystems__ControllerAreaNetwork_CAN___J1939 = (
     "Topic :: Software Development :: Embedded Systems :: Controller Area Network (CAN) :: J1939"
+)
 Topic__SoftwareDevelopment__Internationalization = "Topic :: Software Development :: Internationalization"
 Topic__SoftwareDevelopment__Interpreters = "Topic :: Software Development :: Interpreters"
 Topic__SoftwareDevelopment__Libraries = "Topic :: Software Development :: Libraries"
-Topic__SoftwareDevelopment__Libraries__ApplicationFrameworks = \
+Topic__SoftwareDevelopment__Libraries__ApplicationFrameworks = (
     "Topic :: Software Development :: Libraries :: Application Frameworks"
+)
 Topic__SoftwareDevelopment__Libraries__JavaLibraries = "Topic :: Software Development :: Libraries :: Java Libraries"
 Topic__SoftwareDevelopment__Libraries__PHPClasses = "Topic :: Software Development :: Libraries :: PHP Classes"
 Topic__SoftwareDevelopment__Libraries__PerlModules = "Topic :: Software Development :: Libraries :: Perl Modules"
@@ -862,16 +865,14 @@ Topic__SoftwareDevelopment__Testing = "Topic :: Software Development :: Testing"
 Topic__SoftwareDevelopment__Testing__Acceptance = "Topic :: Software Development :: Testing :: Acceptance"
 Topic__SoftwareDevelopment__Testing__BDD = "Topic :: Software Development :: Testing :: BDD"
 Topic__SoftwareDevelopment__Testing__Mocking = "Topic :: Software Development :: Testing :: Mocking"
-Topic__SoftwareDevelopment__Testing__TrafficGeneration = \
-    "Topic :: Software Development :: Testing :: Traffic Generation"
+Topic__SoftwareDevelopment__Testing__TrafficGeneration = "Topic :: Software Development :: Testing :: Traffic Generation"
 Topic__SoftwareDevelopment__Testing__Unit = "Topic :: Software Development :: Testing :: Unit"
 Topic__SoftwareDevelopment__UserInterfaces = "Topic :: Software Development :: User Interfaces"
 Topic__SoftwareDevelopment__VersionControl = "Topic :: Software Development :: Version Control"
 Topic__SoftwareDevelopment__VersionControl__Bazaar = "Topic :: Software Development :: Version Control :: Bazaar"
 Topic__SoftwareDevelopment__VersionControl__CVS = "Topic :: Software Development :: Version Control :: CVS"
 Topic__SoftwareDevelopment__VersionControl__Git = "Topic :: Software Development :: Version Control :: Git"
-Topic__SoftwareDevelopment__VersionControl__Mercurial = \
-    "Topic :: Software Development :: Version Control :: Mercurial"
+Topic__SoftwareDevelopment__VersionControl__Mercurial = "Topic :: Software Development :: Version Control :: Mercurial"
 Topic__SoftwareDevelopment__VersionControl__RCS = "Topic :: Software Development :: Version Control :: RCS"
 Topic__SoftwareDevelopment__VersionControl__SCCS = "Topic :: Software Development :: Version Control :: SCCS"
 Topic__SoftwareDevelopment__WidgetSets = "Topic :: Software Development :: Widget Sets"
@@ -894,40 +895,44 @@ Topic__System__Hardware__HardwareDrivers = "Topic :: System :: Hardware :: Hardw
 Topic__System__Hardware__Mainframes = "Topic :: System :: Hardware :: Mainframes"
 Topic__System__Hardware__SymmetricMulti_processing = "Topic :: System :: Hardware :: Symmetric Multi-processing"
 Topic__System__Hardware__UniversalSerialBus_USB_ = "Topic :: System :: Hardware :: Universal Serial Bus (USB)"
-Topic__System__Hardware__UniversalSerialBus_USB___Audio = \
-    "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Audio"
-Topic__System__Hardware__UniversalSerialBus_USB___Audio_Video_AV_ = \
+Topic__System__Hardware__UniversalSerialBus_USB___Audio = "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Audio"
+Topic__System__Hardware__UniversalSerialBus_USB___Audio_Video_AV_ = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Audio/Video (AV)"
-Topic__System__Hardware__UniversalSerialBus_USB___CommunicationsDeviceClass_CDC_ = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___CommunicationsDeviceClass_CDC_ = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Communications Device Class (CDC)"
-Topic__System__Hardware__UniversalSerialBus_USB___DiagnosticDevice = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___DiagnosticDevice = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Diagnostic Device"
-Topic__System__Hardware__UniversalSerialBus_USB___Hub = \
-    "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Hub"
-Topic__System__Hardware__UniversalSerialBus_USB___HumanInterfaceDevice_HID_ = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___Hub = "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Hub"
+Topic__System__Hardware__UniversalSerialBus_USB___HumanInterfaceDevice_HID_ = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Human Interface Device (HID)"
-Topic__System__Hardware__UniversalSerialBus_USB___MassStorage = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___MassStorage = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Mass Storage"
-Topic__System__Hardware__UniversalSerialBus_USB___Miscellaneous = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___Miscellaneous = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Miscellaneous"
-Topic__System__Hardware__UniversalSerialBus_USB___Printer = \
-    "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Printer"
-Topic__System__Hardware__UniversalSerialBus_USB___SmartCard = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___Printer = "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Printer"
+Topic__System__Hardware__UniversalSerialBus_USB___SmartCard = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Smart Card"
-Topic__System__Hardware__UniversalSerialBus_USB___Vendor = \
-    "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Vendor"
-Topic__System__Hardware__UniversalSerialBus_USB___Video_UVC_ = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___Vendor = "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Vendor"
+Topic__System__Hardware__UniversalSerialBus_USB___Video_UVC_ = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Video (UVC)"
-Topic__System__Hardware__UniversalSerialBus_USB___WirelessController = \
+)
+Topic__System__Hardware__UniversalSerialBus_USB___WirelessController = (
     "Topic :: System :: Hardware :: Universal Serial Bus (USB) :: Wireless Controller"
+)
 Topic__System__Installation_Setup = "Topic :: System :: Installation/Setup"
 Topic__System__Logging = "Topic :: System :: Logging"
 Topic__System__Monitoring = "Topic :: System :: Monitoring"
 Topic__System__Networking = "Topic :: System :: Networking"
 Topic__System__Networking__Firewalls = "Topic :: System :: Networking :: Firewalls"
 Topic__System__Networking__Monitoring = "Topic :: System :: Networking :: Monitoring"
-Topic__System__Networking__Monitoring__HardwareWatchdog = \
-    "Topic :: System :: Networking :: Monitoring :: Hardware Watchdog"
+Topic__System__Networking__Monitoring__HardwareWatchdog = "Topic :: System :: Networking :: Monitoring :: Hardware Watchdog"
 Topic__System__Networking__TimeSynchronization = "Topic :: System :: Networking :: Time Synchronization"
 Topic__System__OperatingSystem = "Topic :: System :: Operating System"
 Topic__System__OperatingSystemKernels = "Topic :: System :: Operating System Kernels"
@@ -940,12 +945,15 @@ Topic__System__Shells = "Topic :: System :: Shells"
 Topic__System__SoftwareDistribution = "Topic :: System :: Software Distribution"
 Topic__System__SystemShells = "Topic :: System :: System Shells"
 Topic__System__SystemsAdministration = "Topic :: System :: Systems Administration"
-Topic__System__SystemsAdministration__Authentication_Directory = \
+Topic__System__SystemsAdministration__Authentication_Directory = (
     "Topic :: System :: Systems Administration :: Authentication/Directory"
-Topic__System__SystemsAdministration__Authentication_Directory__LDAP = \
+)
+Topic__System__SystemsAdministration__Authentication_Directory__LDAP = (
     "Topic :: System :: Systems Administration :: Authentication/Directory :: LDAP"
-Topic__System__SystemsAdministration__Authentication_Directory__NIS = \
+)
+Topic__System__SystemsAdministration__Authentication_Directory__NIS = (
     "Topic :: System :: Systems Administration :: Authentication/Directory :: NIS"
+)
 Topic__Terminals = "Topic :: Terminals"
 Topic__Terminals__Serial = "Topic :: Terminals :: Serial"
 Topic__Terminals__Telnet = "Topic :: Terminals :: Telnet"
@@ -953,8 +961,7 @@ Topic__Terminals__TerminalEmulators_XTerminals = "Topic :: Terminals :: Terminal
 Topic__TextEditors = "Topic :: Text Editors"
 Topic__TextEditors__Documentation = "Topic :: Text Editors :: Documentation"
 Topic__TextEditors__Emacs = "Topic :: Text Editors :: Emacs"
-Topic__TextEditors__IntegratedDevelopmentEnvironments_IDE_ = \
-    "Topic :: Text Editors :: Integrated Development Environments (IDE)"
+Topic__TextEditors__IntegratedDevelopmentEnvironments_IDE_ = "Topic :: Text Editors :: Integrated Development Environments (IDE)"
 Topic__TextEditors__TextProcessing = "Topic :: Text Editors :: Text Processing"
 Topic__TextEditors__WordProcessors = "Topic :: Text Editors :: Word Processors"
 Topic__TextProcessing = "Topic :: Text Processing"
